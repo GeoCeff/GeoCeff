@@ -1,9 +1,9 @@
 {
  "github": {
-  "total": 627,
-  "week": 53,
+  "total": 636,
+  "week": 60,
   "streak": {
-   "current": 12,
+   "current": 14,
    "best": 42
   },
   "days": [
@@ -1473,7 +1473,11 @@
    ],
    [
     "2026-12-01",
-    0
+    6
+   ],
+   [
+    "2026-12-02",
+    3
    ]
   ],
   "repos": 12,
@@ -1482,37 +1486,37 @@
    {
     "name": "JavaScript",
     "color": "#f1e05a",
-    "share": 30
+    "share": 29.96
    },
    {
     "name": "TypeScript",
     "color": "#3178c6",
-    "share": 21.97
+    "share": 22.09
    },
    {
     "name": "Python",
     "color": "#3572A5",
-    "share": 19.04
+    "share": 19.01
    },
    {
     "name": "C++",
     "color": "#f34b7d",
-    "share": 14.97
+    "share": 14.95
    },
    {
     "name": "PowerShell",
     "color": "#012456",
-    "share": 4.27
+    "share": 4.26
    },
    {
     "name": "GDScript",
     "color": "#355570",
-    "share": 4.05
+    "share": 4.04
    },
    {
     "name": "CSS",
     "color": "#663399",
-    "share": 3.75
+    "share": 3.74
    },
    {
     "name": "HTML",
@@ -1552,9 +1556,9 @@
   "medium": 6,
   "hard": 1,
   "totals": {
-   "easy": 979,
-   "medium": 2154,
-   "hard": 995
+   "easy": 978,
+   "medium": 2155,
+   "hard": 996
   },
   "ranking": 5000001,
   "latest": {
@@ -1562,5 +1566,5 @@
    "date": "2026-10-27"
   }
  },
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
