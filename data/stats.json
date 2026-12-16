@@ -1,9 +1,9 @@
 {
  "github": {
-  "total": 770,
-  "week": 54,
+  "total": 777,
+  "week": 60,
   "streak": {
-   "current": 5,
+   "current": 6,
    "best": 42
   },
   "days": [
@@ -1478,6 +1478,10 @@
    [
     "2026-12-16",
     5
+   ],
+   [
+    "2026-12-17",
+    7
    ]
   ],
   "repos": 12,
@@ -1486,47 +1490,47 @@
    {
     "name": "JavaScript",
     "color": "#f1e05a",
-    "share": 29.96
+    "share": 32.51
    },
    {
     "name": "TypeScript",
     "color": "#3178c6",
-    "share": 22.09
-   },
-   {
-    "name": "Python",
-    "color": "#3572A5",
-    "share": 19.01
+    "share": 23.65
    },
    {
     "name": "C++",
     "color": "#f34b7d",
-    "share": 14.95
+    "share": 16.01
+   },
+   {
+    "name": "Python",
+    "color": "#3572A5",
+    "share": 13.2
    },
    {
     "name": "PowerShell",
     "color": "#012456",
-    "share": 4.26
+    "share": 4.57
    },
    {
     "name": "GDScript",
     "color": "#355570",
-    "share": 4.04
+    "share": 4.33
    },
    {
     "name": "CSS",
     "color": "#663399",
-    "share": 3.74
+    "share": 3.59
    },
    {
     "name": "HTML",
     "color": "#e34c26",
-    "share": 1.55
+    "share": 1.72
    },
    {
     "name": "C#",
     "color": "#7355dd",
-    "share": 0.37
+    "share": 0.4
    },
    {
     "name": "NSIS",
@@ -1566,5 +1570,5 @@
    "date": "2026-10-27"
   }
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
