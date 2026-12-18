@@ -1,7 +1,7 @@
 {
  "github": {
-  "total": 770,
-  "week": 70,
+  "total": 772,
+  "week": 72,
   "streak": {
    "current": 7,
    "best": 23
@@ -1485,7 +1485,7 @@
    ],
    [
     "2026-12-18",
-    2
+    4
    ]
   ],
   "repos": 12,
@@ -1494,22 +1494,22 @@
    {
     "name": "JavaScript",
     "color": "#f1e05a",
-    "share": 32.54
+    "share": 31.71
    },
    {
     "name": "TypeScript",
     "color": "#3178c6",
-    "share": 23.67
+    "share": 23.85
    },
    {
     "name": "C++",
     "color": "#f34b7d",
-    "share": 16.02
+    "share": 16.14
    },
    {
     "name": "Python",
     "color": "#3572A5",
-    "share": 13.17
+    "share": 13.27
    },
    {
     "name": "PowerShell",
@@ -1519,17 +1519,17 @@
    {
     "name": "GDScript",
     "color": "#355570",
-    "share": 4.33
+    "share": 4.36
    },
    {
     "name": "CSS",
     "color": "#663399",
-    "share": 3.6
+    "share": 3.91
    },
    {
     "name": "HTML",
     "color": "#e34c26",
-    "share": 1.72
+    "share": 1.81
    },
    {
     "name": "C#",
