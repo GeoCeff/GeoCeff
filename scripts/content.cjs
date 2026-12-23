@@ -6,7 +6,7 @@ const profile = {
   github: 'GeoCeff',
   leetcode: 'Vinzr',
   role: 'COMPUTER SCIENCE / BUILDER / DATA + GAME SYSTEMS',
-  focus: "I build local-first tools, data interfaces, and game systems that turn technical ideas into usable software. I'm a Computer Science student at UP Cebu and a DOST-SEI undergraduate scholar.",
+  focus: "I'm a second-year Computer Science student at UP Cebu and a DOST-SEI undergraduate scholar. I build local-first tools, automation workflows, data interfaces, and game systems.",
   chips: ['CEBU, PH', 'UP CEBU', 'DOST-SEI SCHOLAR', 'BUILDING'],
   portfolio: 'https://geogabaisen.vercel.app/',
   portfolioShort: 'geogabaisen.vercel.app',
@@ -16,8 +16,8 @@ const profile = {
 // art: which pictogram the card draws (see cards.cjs)
 const projects = [
   {
-    slug: 'stock-tester-and-simulator', kicker: '01 / MARKET RESEARCH', title: 'Quantitative Trading Platform', art: 'chart',
-    text: 'Research and paper-trading workspace for comparing tickers, testing strategies, and reviewing risk metrics.',
+    slug: 'stock-tester-and-simulator', kicker: '01 / MARKET RESEARCH', title: 'Stock Lab', art: 'chart',
+    text: 'Local market research and paper-trading desk with strategy evidence, fee-aware previews, and a one-click Windows launcher.',
     stack: ['python', 'streamlit', 'backtesting'],
   },
   {
@@ -34,6 +34,26 @@ const projects = [
     slug: 'python-automation-toolkit', kicker: '04 / AUTOMATION', title: 'Python Automation Toolkit', art: 'terminal',
     text: 'Practical command-line utilities for organizing files, generating CSV reports, and creating backups.',
     stack: ['python', 'cli', 'ci'],
+  },
+  {
+    slug: 'email-automation', kicker: '05 / OUTREACH AUTOMATION', title: 'Auto Response Email', art: 'terminal',
+    text: 'Consent-first email workflows: personalized drafts, SMTP/IMAP reply review, opt-out suppression, and local audit logs.',
+    stack: ['python', 'smtp/imap', 'csv'],
+  },
+  {
+    slug: 'philippine-demographic-mapper', kicker: '06 / DATA VISUALIZATION', title: 'MapMaker PH', art: 'chart',
+    text: 'Free Philippine map designer with PSA 2024 census data, CSV/XLSX import review, and export-ready infographics.',
+    stack: ['javascript', 'geojson', 'cloudflare pages'],
+  },
+  {
+    slug: 'school-materials-manager-public', kicker: '07 / LOCAL SEARCH', title: 'Archive Search', art: 'browser',
+    text: 'Offline document search with SQLite FTS5, attributed passages, PDF previews, bookmarks, and optional local OCR.',
+    stack: ['electron', 'typescript', 'sqlite'],
+  },
+  {
+    slug: 'resume-manager', kicker: '08 / DOCUMENT AUTOMATION', title: 'Resume Manager', art: 'terminal',
+    text: 'Windows utility for maintaining paired public/private Word and PDF resumes with local version history.',
+    stack: ['python', 'powershell', 'docx'],
   },
 ];
 
