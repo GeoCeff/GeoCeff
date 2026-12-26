@@ -1,7 +1,7 @@
 {
  "github": {
-  "total": 1191,
-  "week": 384,
+  "total": 1396,
+  "week": 589,
   "streak": {
    "current": 15,
    "best": 23
@@ -1473,82 +1473,82 @@
    ],
    [
     "2026-12-22",
-    112
+    126
    ],
    [
     "2026-12-23",
-    122
+    133
    ],
    [
     "2026-12-24",
-    34
+    44
    ],
    [
     "2026-12-25",
-    49
+    51
    ],
    [
     "2026-12-26",
-    4
+    172
    ]
   ],
   "repos": 13,
   "stars": 5,
   "languages": [
    {
-    "name": "HTML",
-    "color": "#e34c26",
-    "share": 84.96
-   },
-   {
     "name": "JavaScript",
     "color": "#f1e05a",
-    "share": 5.72
+    "share": 40.68
    },
    {
     "name": "TypeScript",
     "color": "#3178c6",
-    "share": 3.16
-   },
-   {
-    "name": "C++",
-    "color": "#f34b7d",
-    "share": 2.14
+    "share": 17.57
    },
    {
     "name": "Python",
     "color": "#3572A5",
-    "share": 1.76
+    "share": 14.49
+   },
+   {
+    "name": "C++",
+    "color": "#f34b7d",
+    "share": 11.38
    },
    {
     "name": "CSS",
     "color": "#663399",
-    "share": 0.99
+    "share": 5.97
    },
    {
     "name": "PowerShell",
     "color": "#012456",
-    "share": 0.61
+    "share": 4.14
    },
    {
     "name": "GDScript",
     "color": "#355570",
-    "share": 0.58
+    "share": 3.08
+   },
+   {
+    "name": "HTML",
+    "color": "#e34c26",
+    "share": 2.33
    },
    {
     "name": "C#",
     "color": "#7355dd",
-    "share": 0.05
+    "share": 0.28
    },
    {
     "name": "VBScript",
     "color": "#15dcdc",
-    "share": 0.01
+    "share": 0.05
    },
    {
     "name": "NSIS",
     "color": null,
-    "share": 0
+    "share": 0.01
    },
    {
     "name": "Shell",
