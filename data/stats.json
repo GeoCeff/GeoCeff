@@ -1,9 +1,9 @@
 {
  "github": {
-  "total": 1478,
-  "week": 608,
+  "total": 1521,
+  "week": 524,
   "streak": {
-   "current": 17,
+   "current": 18,
    "best": 23
   },
   "days": [
@@ -1217,7 +1217,7 @@
    ],
    [
     "2026-10-26",
-    4
+    5
    ],
    [
     "2026-10-27",
@@ -1461,15 +1461,19 @@
    ],
    [
     "2026-12-26",
-    244
+    248
    ],
    [
     "2026-12-27",
-    9
+    11
    ],
    [
     "2026-12-28",
-    1
+    4
+   ],
+   [
+    "2026-12-29",
+    33
    ]
   ],
   "repos": 13,
@@ -1478,47 +1482,47 @@
    {
     "name": "JavaScript",
     "color": "#f1e05a",
-    "share": 40.72
+    "share": 41.51
    },
    {
     "name": "TypeScript",
     "color": "#3178c6",
-    "share": 17.52
+    "share": 17.06
    },
    {
     "name": "Python",
     "color": "#3572A5",
-    "share": 14.61
+    "share": 14.48
    },
    {
     "name": "C++",
     "color": "#f34b7d",
-    "share": 11.33
+    "share": 11.03
    },
    {
     "name": "CSS",
     "color": "#663399",
-    "share": 5.95
+    "share": 6.02
    },
    {
     "name": "PowerShell",
     "color": "#012456",
-    "share": 4.13
+    "share": 4.17
    },
    {
     "name": "GDScript",
     "color": "#355570",
-    "share": 3.06
+    "share": 2.98
    },
    {
     "name": "HTML",
     "color": "#e34c26",
-    "share": 2.32
+    "share": 2.39
    },
    {
     "name": "C#",
     "color": "#7355dd",
-    "share": 0.28
+    "share": 0.27
    },
    {
     "name": "VBScript",
@@ -1563,5 +1567,5 @@
    "date": "2026-10-27"
   }
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
