@@ -73,6 +73,7 @@ const dataUri = (file, mime) => `data:${mime};base64,${fs.readFileSync(path.join
 const PICTO = {
   chart: '<path d="M3 20.5h18"/><path d="M4.5 16l4.5-4.5 3.5 3 7-7.5"/><path d="M15.5 7h4v4"/>',
   controller: '<path d="M6.5 7.5h11a3.8 3.8 0 013.7 4.7l-.8 3.5a2.1 2.1 0 01-3.6.9l-2-2.1H9.2l-2 2.1a2.1 2.1 0 01-3.6-.9l-.8-3.5a3.8 3.8 0 013.7-4.7z"/><path d="M7.6 10v3.2M6 11.6h3.2"/><circle cx="15" cy="12.6" r="1" fill="currentColor" stroke="none"/><circle cx="17.2" cy="10.6" r="1" fill="currentColor" stroke="none"/>',
+  audio: '<path d="M3 10v4M7.5 6v12M12 3v18M16.5 6v12M21 10v4"/>',
   browser: '<rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M2.5 9h19"/><path d="M5.5 6.8h.01M8 6.8h.01M10.5 6.8h.01" stroke-width="2.2"/><path d="M7 13.5h6M7 16.5h9"/>',
   terminal: '<rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M6.5 10l3 2.5-3 2.5"/><path d="M12 15.5h5"/>',
   code: '<rect x="2.5" y="3.5" width="19" height="17" rx="2.5"/><path d="M2.5 8h19"/><path d="M9.5 11.5L7 14l2.5 2.5M14.5 11.5L17 14l-2.5 2.5"/>',
@@ -775,7 +776,7 @@ function projectCard(p, { animated = true, lines = 3, begin = 0 } = {}) {
   const t = NIGHT, W = CW + CPAD * 2;
   const innerH = 92 + Math.max(0, lines - 1) * 18 + 24 + 30;
   const H = innerH + CPAD * 2;
-  const s = new SVG(W, H, `${p.title}, public repository`, `${p.text} Built with ${p.stack.join(', ')}.`);
+  const s = new SVG(W, H, `${p.title}, ${p.href ? 'live demo' : 'public repository'}`, `${p.text} Built with ${p.stack.join(', ')}.`);
   const sh = cardShell(s, W, H, 'c', CPAD, animated);
   const o = [sh.open];
   const fade = (i) => animated ? fadeIn(.15 + i * .12) : '';
@@ -785,7 +786,7 @@ function projectCard(p, { animated = true, lines = 3, begin = 0 } = {}) {
   o.push(`<g>${s.text(p.kicker, ox + 82, oy + 34, 9.5, { face: 'mono', fill: t.soft, spacing: 1.4 })}${fade(0)}</g>`);
   const tsize = Math.min(16.5, 16.5 * 276 / s.measure(p.title, 16.5, 'display'));
   o.push(`<g>${s.text(p.title, ox + 82, oy + 58, tsize, { face: 'display', fill: t.ink })}${fade(1)}</g>`);
-  o.push(pill(s, 'repo', ox + CW - 16, oy + 16, { animated }));
+  o.push(pill(s, p.href ? 'live' : 'repo', ox + CW - 16, oy + 16, { animated }));
   const desc = s.wrap(p.text, 11.5, CW - 36, 'body');
   o.push(`<g>${desc.map((l, i) => s.text(l, ox + 18, oy + 92 + i * 18, 11.5, { face: 'body', fill: t.mute })).join('')}${fade(2)}</g>`);
   o.push(strip(s, { x: ox, y: oy + innerH - 30, w: CW, h: 30, cmd: p.stack.join('  '), animated, id: 'ty', dur: 7, begin }));

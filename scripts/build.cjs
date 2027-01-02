@@ -35,7 +35,7 @@ for (const [mode, t] of [['dark', NIGHT], ['light', LIGHT]]) {
 
 const sections = {
   metrics: { num: '01', kicker: 'GITHUB METRICS', title: 'Activity, on record.', sub: 'Activity · contributions · languages · LeetCode · featured repos', icon: 'bars' },
-  work: { num: '02', kicker: 'SELECTED WORK', title: 'Selected work.', sub: 'Public projects · data systems · game development · automation', icon: 'code' },
+  work: { num: '02', kicker: 'SELECTED WORK', title: 'Selected work.', sub: 'Projects · data systems · game development · automation', icon: 'code' },
   stack: { num: '03', kicker: 'STACK', title: 'Tools I reach for.', sub: 'Languages · frameworks · UI · tools · platforms', icon: 'layers' },
   contact: { num: '04', kicker: 'CONTACT', title: 'Open a channel.', sub: 'Portfolio · email · LinkedIn · LeetCode · DataCamp', icon: 'mail' },
 };
@@ -117,7 +117,7 @@ const cardW = A.CW + A.CPAD * 2;
 const grid2 = items => `<p align="center">\n${items.slice(0, 2).join('\n')}<br>\n${items.slice(2).join('\n')}\n</p>`;
 
 out.push(h3('work', sections.work, `${gh}?tab=repositories`));
-out.push(grid2(projects.map(p => `<a href="${gh}/${p.slug}">${motion(`projects/${p.slug}`, `${p.title}: ${p.text} Built with ${p.stack.join(', ')}.`, `width="${cardW}"`)}</a>`)));
+out.push(grid2(projects.map(p => `<a href="${p.href || `${gh}/${p.slug}`}">${motion(`projects/${p.slug}`, `${p.title}: ${p.text} Built with ${p.stack.join(', ')}.`, `width="${cardW}"`)}</a>`)));
 
 out.push(h3('stack', sections.stack, `${profile.portfolio}#skills`));
 const stackAlt = stack.map(g => `${g.group}: ${g.items.map(i => i[0]).join(', ')}`).join('. ');

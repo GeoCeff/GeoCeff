@@ -26,9 +26,10 @@ const projects = [
     stack: ['godot', 'c++', 'gdextension'],
   },
   {
-    slug: 'chatgpt-thread-optimizer', kicker: '03 / BROWSER TOOLING', title: 'ChatGPT Thread Optimizer', art: 'browser',
-    text: 'Browser extension that reduces rendering pressure in long ChatGPT conversations by parking older turns.',
-    stack: ['javascript', 'extension', 'performance'],
+    slug: 'placebeat-studio', kicker: '03 / MALFUNCTION WINNER', title: 'Placebeat Studio', art: 'audio',
+    href: 'https://placebeat-studio.vercel.app/#studio',
+    text: 'Our Malfunction hackathon winner: audio effects break the studio interface while the music plays on.',
+    stack: ['react', 'typescript', 'web audio'],
   },
   {
     slug: 'python-automation-toolkit', kicker: '04 / AUTOMATION', title: 'Python Automation Toolkit', art: 'terminal',
